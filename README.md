@@ -1,7 +1,7 @@
 # RP5 & Native Android Port Obtainium Pack
 
 [![Android 13](https://img.shields.io/badge/Android-13_(Retroid_Pocket_5)-3DDC84?logo=android&logoColor=white)](https://github.com/dmillerzx/Obtainium-Emulation-Pack)
-[![Apps](https://img.shields.io/badge/Tracked_Apps-30_(Emulators_%2B_21_Native_Ports)-blueviolet)](obtainium-emulation-pack-latest.json)
+[![Apps](https://img.shields.io/badge/Tracked_Apps-32_(Emulators_%2B_21_Native_Ports)-blueviolet)](obtainium-emulation-pack-latest.json)
 [![Obtainium](https://img.shields.io/badge/Obtainium-JSON_Import-6A5ACD)](https://github.com/ImranR98/Obtainium)
 [![Issues](https://img.shields.io/github/issues/dmillerzx/Obtainium-Emulation-Pack)](https://github.com/dmillerzx/Obtainium-Emulation-Pack/issues)
 
