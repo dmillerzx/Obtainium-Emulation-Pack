@@ -420,8 +420,8 @@
       "url": "https://github.com/james2doyle/ffta-recomp",
       "author": "james2doyle",
       "name": "Final Fantasy Tactics Advance Recompiled",
-      "installedVersion": "v2.1",
-      "latestVersion": "v2.1",
+      "installedVersion": "v2.3",
+      "latestVersion": "v2.3",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"FFTARecomp.*arm64.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"minimumUpdateAgeDays\": \"\", \"appName\": \"FFTA Recompiled\", \"appAuthor\": \"james2doyle\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"allowedSigningCertHashes\": \"\", \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Final Fantasy Tactics Advance Native Recompilation\", \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\", \"includeTarballs\": false, \"tarballedApkFilterRegEx\": \"\", \"GHReqPrefix\": \"\"}",
       "categories": [
@@ -472,38 +472,6 @@
       "latestVersion": "v0.9.6",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"apkFilterRegEx\": \"tmc-multi-android.*\\\\.apk$\", \"versionDetection\": true, \"appName\": \"Project Picori\", \"appAuthor\": \"999sian\", \"about\": \"The Minish Cap Native Decompilation\"}",
-      "categories": [
-        "Port"
-      ],
-      "allowIdChange": false,
-      "overrideSource": "GitHub",
-      "apkUrls": "[]"
-    },
-    {
-      "id": "com.driftdroid.android",
-      "url": "https://github.com/dorPXP/driftdroid",
-      "author": "dorPXP",
-      "name": "DriftDroid (Mario Kart Wii)",
-      "installedVersion": "v1.4.0",
-      "latestVersion": "v1.4.0",
-      "preferredApkIndex": 0,
-      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"apkFilterRegEx\": \"DriftDroid.*\\\\.apk$\", \"versionDetection\": true, \"appName\": \"DriftDroid\", \"appAuthor\": \"dorPXP\", \"about\": \"Mario Kart Wii Native Android Port\"}",
-      "categories": [
-        "Port"
-      ],
-      "allowIdChange": false,
-      "overrideSource": "GitHub",
-      "apkUrls": "[]"
-    },
-    {
-      "id": "com.wither.nsmbw",
-      "url": "https://github.com/WitherBlitz/NSMB-Wii-Multiplayer-Recompilation",
-      "author": "WitherBlitz",
-      "name": "New Super Mario Bros. Wii Recompiled",
-      "installedVersion": "v0.5.0",
-      "latestVersion": "v0.5.0",
-      "preferredApkIndex": 0,
-      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"apkFilterRegEx\": \"NSMBW.*android.*arm64.*\\\\.apk$\", \"versionDetection\": true, \"appName\": \"NSMBW Recompiled\", \"appAuthor\": \"WitherBlitz\", \"about\": \"New Super Mario Bros. Wii Native Recompilation\"}",
       "categories": [
         "Port"
       ],
@@ -568,6 +536,54 @@
       ],
       "allowIdChange": false,
       "overrideSource": "HTML"
+    },
+    {
+      "id": "io.github.shmargus.gsrecomp",
+      "url": "https://github.com/Shmargus/GSRecomp",
+      "author": "Shmargus",
+      "name": "Golden Sun Recompiled",
+      "installedVersion": "0.9.3",
+      "latestVersion": "0.9.3",
+      "apkUrls": "[[\"GoldenSunRecompiled-0.9.3-android.apk\", \"https://github.com/Shmargus/GSRecomp/releases/download/0.9.3/GoldenSunRecompiled-0.9.3-android.apk\"]]",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": true, \"fallbackToOlderReleases\": true, \"apkFilterRegEx\": \"GoldenSunRecompiled-.*-android\\\\.apk$\", \"versionDetection\": true, \"appName\": \"Golden Sun Recompiled\", \"appAuthor\": \"Shmargus\", \"about\": \"Golden Sun & The Lost Age Native Static Recompilation\"}",
+      "categories": [
+        "Port"
+      ],
+      "allowIdChange": false,
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "com.douglashalse.ssx3",
+      "url": "https://github.com/DouglasHalse/SSX3RecompAndroid",
+      "author": "DouglasHalse",
+      "name": "SSX 3",
+      "installedVersion": "android-v0.1.11",
+      "latestVersion": "android-v0.1.11",
+      "apkUrls": "[[\"ssx3-android-0.1.11.apk\", \"https://github.com/DouglasHalse/SSX3RecompAndroid/releases/download/android-v0.1.11/ssx3-android-0.1.11.apk\"]]",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"apkFilterRegEx\": \"ssx3-android-.*\\\\.apk$\", \"versionDetection\": true, \"appName\": \"SSX 3\", \"appAuthor\": \"DouglasHalse\", \"about\": \"SSX 3 (Original Xbox PAL) Native Static Recompilation\"}",
+      "categories": [
+        "Port"
+      ],
+      "allowIdChange": false,
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "com.droiddeck.launcher",
+      "url": "https://github.com/Droid-Deck/DroidDeck",
+      "author": "Droid-Deck",
+      "name": "DroidDeck",
+      "installedVersion": "0.7.11",
+      "latestVersion": "0.7.11",
+      "apkUrls": "[[\"DroidDeck-0.7.11.apk\", \"https://github.com/Droid-Deck/DroidDeck/releases/download/0.7.11/DroidDeck-0.7.11.apk\"]]",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"apkFilterRegEx\": \"^DroidDeck-[0-9.]+\\\\.apk$\", \"versionDetection\": true, \"appName\": \"DroidDeck\", \"appAuthor\": \"Droid-Deck\", \"about\": \"SteamOS-style Steam launcher for Android\"}",
+      "categories": [
+        "Frontend"
+      ],
+      "allowIdChange": false,
+      "overrideSource": "GitHub"
     }
   ]
 }
