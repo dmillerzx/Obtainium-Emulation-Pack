@@ -73,3 +73,9 @@ flowchart LR
 
 - Built for [Obtainium](https://github.com/ImranR98/Obtainium) by ImranR98.
 - Originally forked from [RJNY/Obtainium-Emulation-Pack](https://github.com/RJNY/Obtainium-Emulation-Pack) and rewritten around the Retroid Pocket 5 native port & emulation stack.
+
+---
+
+## Support
+
+If this project has been useful to you, you can support ongoing development on [GitHub Sponsors](https://github.com/sponsors/dmillerzx), [Ko-fi](https://ko-fi.com/dmillerzx), or [Buy Me a Coffee](https://buymeacoffee.com/dmillerzx). Totally optional—everything stays free and open source.
