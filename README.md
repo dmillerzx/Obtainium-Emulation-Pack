@@ -50,12 +50,13 @@ flowchart LR
 | **SymphonyRecomp Ultimate** | `com.blacklabelhq.sotn` | [dmillerzx/SymphonyRecomp-Ultimate-Android](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android) | SotN Ultimate v1.5, widescreen, GLES 3.0 |
 | **Diddy Kong Racing Recompiled (DKR-R)** | `io.github.thatguymcd.dkrr.preview` | [dmillerzx/DKR-R](https://github.com/dmillerzx/DKR-R) | RT64 Vulkan, Track Lab, rollback netplay |
 | **Banjo-Kazooie Recompiled** | `com.aure.banjorecomp` | [dmillerzx/BanjoRecomp-Android](https://github.com/dmillerzx/BanjoRecomp-Android) | RT64 Vulkan, AdrenoTools Turnip loader |
+| **SSX 3** | `com.douglashalse.ssx3` | [dmillerzx/SSX3RecompAndroid](https://github.com/dmillerzx/SSX3RecompAndroid) | Vulkan 1.1 + `AHardwareBuffer`, 1080p 60 FPS |
 
 <details>
-<summary><strong>Additional Community Native Ports (17)</strong></summary>
+<summary><strong>Additional Community Native Ports (16)</strong></summary>
 
 - **N64 & Wii / GameCube**: *Mario Kart 64 (SpaghettiKart)*, *Star Fox 64 (Starship)*, *Perfect Dark*, *Ship of Harkinian (OoT)*, *2 Ship 2 Harkinian (MM)*, *Donkey Kong 64 Recompiled*, *The Legend of Zelda: Twilight Princess (Dusklight)*
-- **GBA / SNES / Xbox / Classic PC & Fangames**: *Zelda 3 (A Link to the Past)*, *Final Fantasy Tactics Advance Recompiled*, *The Legend of Zelda: The Minish Cap (Project Picori)*, *Golden Sun Recompiled*, *SSX 3*, *Halo: Combat Evolved*, *Sonic Robo Blast 2 (SRB2)*, *Sonic 3 A.I.R.*, *Apotris*, *Space Cadet 3D Pinball*
+- **GBA / SNES / Xbox / Classic PC & Fangames**: *Zelda 3 (A Link to the Past)*, *Final Fantasy Tactics Advance Recompiled*, *The Legend of Zelda: The Minish Cap (Project Picori)*, *Golden Sun Recompiled*, *Halo: Combat Evolved*, *Sonic Robo Blast 2 (SRB2)*, *Sonic 3 A.I.R.*, *Apotris*, *Space Cadet 3D Pinball*
 
 </details>
 
