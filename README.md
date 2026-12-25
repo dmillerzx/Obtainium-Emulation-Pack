@@ -1,7 +1,7 @@
 # RP5 & Native Android Port Obtainium Pack
 
 [![Android 13](https://img.shields.io/badge/Android-13_(Retroid_Pocket_5)-3DDC84?logo=android&logoColor=white)](https://github.com/dmillerzx/Obtainium-Emulation-Pack)
-[![Apps](https://img.shields.io/badge/Tracked_Apps-33_(Emulators_%2B_Native_Ports)-blueviolet)](obtainium-emulation-pack-latest.json)
+[![Apps](https://img.shields.io/badge/Tracked_Apps-34_(Emulators_%2B_Native_Ports)-blueviolet)](obtainium-emulation-pack-latest.json)
 [![Release](https://img.shields.io/github/v/release/dmillerzx/Obtainium-Emulation-Pack?label=Pack_Release&color=brightgreen)](https://github.com/dmillerzx/Obtainium-Emulation-Pack/releases/latest)
 [![Obtainium](https://img.shields.io/badge/Obtainium-JSON_Import-6A5ACD)](https://github.com/ImranR98/Obtainium)
 [![Issues](https://img.shields.io/github/issues/dmillerzx/Obtainium-Emulation-Pack)](https://github.com/dmillerzx/Obtainium-Emulation-Pack/issues)
@@ -20,7 +20,7 @@ Unlike generic emulator-only packs, this manifest pairs **standalone emulators &
 ```mermaid
 flowchart LR
     PS["Google Play Store (Dolphin, DuckStation)"] --> RP5["Retroid Pocket 5 (Android 13)"]
-    OB["Obtainium Pack (33 Apps via GitHub & HTML)"] --> RP5
+    OB["Obtainium Pack (34 Apps via GitHub & HTML)"] --> RP5
     WK["Manual / Weekly Fallback (Patreon & Custom Builds)"] --> RP5
     RP5 --> ES["ES-DE Frontend"]
 ```
@@ -40,7 +40,7 @@ flowchart LR
 
 ---
 
-## What's Included (33 Apps)
+## What's Included (34 Apps)
 
 ### Native ARM64 Recompilations & Source Ports (Maintained Downstream)
 
@@ -49,8 +49,9 @@ flowchart LR
 | **OutRun 2006: Coast 2 Coast** | `org.outrun2.c2c` | [dmillerzx/outrun2-decomp](https://github.com/dmillerzx/outrun2-decomp) | SDL2 + Vulkan, 1080p 60 FPS |
 | **SymphonyRecomp Ultimate** | `com.blacklabelhq.sotn` | [dmillerzx/SymphonyRecomp-Ultimate-Android](https://github.com/dmillerzx/SymphonyRecomp-Ultimate-Android) | SotN Ultimate v1.5, widescreen, GLES 3.0 |
 | **Diddy Kong Racing Recompiled (DKR-R)** | `io.github.thatguymcd.dkrr.preview` | [dmillerzx/DKR-R](https://github.com/dmillerzx/DKR-R) | RT64 Vulkan, Track Lab, rollback netplay |
-| **Banjo-Kazooie Recompiled** | `com.aure.banjorecomp` | [dmillerzx/BanjoRecomp-Android](https://github.com/dmillerzx/BanjoRecomp-Android) | RT64 Vulkan, AdrenoTools Turnip loader |
-| **SSX 3** | `com.douglashalse.ssx3` | [dmillerzx/SSX3RecompAndroid](https://github.com/dmillerzx/SSX3RecompAndroid) | Vulkan 1.1 + `AHardwareBuffer`, 1080p 60 FPS |
+| **Banjo-Kazooie Recompiled** | `com.aure.banjorecomp` | [dmillerzx/BanjoRecomp-Android](https://github.com/dmillerzx/BanjoRecomp-Android) | RT64 Vulkan, AdrenoTools Turnip loader, device-motor rumble |
+| **SSX 3** | `com.douglashalse.ssx3` | [dmillerzx/SSX3RecompAndroid](https://github.com/dmillerzx/SSX3RecompAndroid) | Bundled Mesa Turnip v26.0.0 R8 / Vulkan 1.1, 1080p 60 FPS |
+| **TimeSplitters Collection** | `org.tscollection.app` | [dmillerzx/timesplitters-collection](https://github.com/dmillerzx/timesplitters-collection) | TS2 + TSFP Xbox recompilation, Adreno 650 Vulkan |
 
 <details>
 <summary><strong>Additional Community Native Ports (16)</strong></summary>
