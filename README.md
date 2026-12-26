@@ -1,10 +1,29 @@
 # RP5 & Native Android Port Obtainium Pack
 
-[![Android 13](https://img.shields.io/badge/Android-13_(Retroid_Pocket_5)-3DDC84?logo=android&logoColor=white)](https://github.com/dmillerzx/Obtainium-Emulation-Pack)
-[![Apps](https://img.shields.io/badge/Tracked_Apps-34_(Emulators_%2B_Native_Ports)-blueviolet)](obtainium-emulation-pack-latest.json)
-[![Release](https://img.shields.io/github/v/release/dmillerzx/Obtainium-Emulation-Pack?label=Pack_Release&color=brightgreen)](https://github.com/dmillerzx/Obtainium-Emulation-Pack/releases/latest)
-[![Obtainium](https://img.shields.io/badge/Obtainium-JSON_Import-6A5ACD)](https://github.com/ImranR98/Obtainium)
-[![Issues](https://img.shields.io/github/issues/dmillerzx/Obtainium-Emulation-Pack)](https://github.com/dmillerzx/Obtainium-Emulation-Pack/issues)
+<p align="center">
+  <a href="https://github.com/dmillerzx/Obtainium-Emulation-Pack/releases/latest">
+    <img src="https://img.shields.io/github/v/release/dmillerzx/Obtainium-Emulation-Pack?label=Pack%20Release&color=brightgreen&style=for-the-badge" alt="Pack Release">
+  </a>
+  <img src="https://img.shields.io/badge/Android-13%20(Retroid%20Pocket%205)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 13 (Retroid Pocket 5)">
+  <a href="obtainium-emulation-pack-latest.json">
+    <img src="https://img.shields.io/badge/Tracked%20Apps-34%20(Emulators%20%2B%20Ports)-blueviolet?style=for-the-badge" alt="Tracked Apps: 34">
+  </a>
+  <a href="https://github.com/ImranR98/Obtainium">
+    <img src="https://img.shields.io/badge/Obtainium-JSON%20Import-6A5ACD?style=for-the-badge" alt="Obtainium JSON Import">
+  </a>
+  <a href="https://github.com/dmillerzx/Obtainium-Emulation-Pack/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/dmillerzx/Obtainium-Emulation-Pack?style=for-the-badge&color=lightgrey" alt="License">
+  </a>
+  <a href="https://github.com/sponsors/dmillerzx">
+    <img src="https://img.shields.io/badge/Sponsor-%40dmillerzx-pink?style=for-the-badge&logo=githubsponsors" alt="Sponsor @dmillerzx">
+  </a>
+  <a href="https://github.com/dmillerzx/Obtainium-Emulation-Pack/issues">
+    <img src="https://img.shields.io/github/issues/dmillerzx/Obtainium-Emulation-Pack?style=for-the-badge&color=orange" alt="GitHub Issues">
+  </a>
+  <a href="https://github.com/dmillerzx/Obtainium-Emulation-Pack/releases">
+    <img src="https://img.shields.io/github/downloads/dmillerzx/Obtainium-Emulation-Pack/total?style=for-the-badge&color=teal" alt="Total Downloads">
+  </a>
+</p>
 
 A curated [Obtainium](https://github.com/ImranR98/Obtainium) import configuration built specifically for the **Retroid Pocket 5 (Snapdragon 865 / Adreno 650)** and similar ARM64 Android handhelds.
 
@@ -51,7 +70,7 @@ flowchart LR
 | **Diddy Kong Racing Recompiled (DKR-R)** | `io.github.thatguymcd.dkrr.preview` | [dmillerzx/DKR-R](https://github.com/dmillerzx/DKR-R) | RT64 Vulkan, Track Lab, rollback netplay |
 | **Banjo-Kazooie Recompiled** | `com.aure.banjorecomp` | [dmillerzx/BanjoRecomp-Android](https://github.com/dmillerzx/BanjoRecomp-Android) | RT64 Vulkan, AdrenoTools Turnip loader, device-motor rumble |
 | **SSX 3** | `com.douglashalse.ssx3` | [dmillerzx/SSX3RecompAndroid](https://github.com/dmillerzx/SSX3RecompAndroid) | Bundled Mesa Turnip v26.0.0 R8 / Vulkan 1.1, 1080p 60 FPS |
-| **TimeSplitters Collection** | `org.tscollection.app` | [dmillerzx/timesplitters-collection](https://github.com/dmillerzx/timesplitters-collection) | TS2 + TSFP Xbox recompilation, Adreno 650 Vulkan |
+| **TimeSplitters Collection** *(Very Early Alpha)* | `org.tscollection.app` | [dmillerzx/timesplitters-collection](https://github.com/dmillerzx/timesplitters-collection) | Developer preview (shell APK, PC cross-compile required); Adreno 650 Vulkan |
 
 <details>
 <summary><strong>Additional Community Native Ports (16)</strong></summary>
